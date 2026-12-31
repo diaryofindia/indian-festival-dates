@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
   - name: Diary of India
-    url: https://diaryofindia.com/festivals/
-    about: The same dates, festival by festival, on the site.
+    url: https://diaryofindia.com/data/
+    about: The open data page on the site, with the same two files.

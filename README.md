@@ -2,7 +2,7 @@
 
 50 festivals in 13 places: India and 12 cities abroad. 650 dates, each with how sure it is.
 
-Published by [Diary of India](https://diaryofindia.com/). The festivals that have a page on the site show the same dates: [festival pages](https://diaryofindia.com/festivals/).
+Published by [Diary of India](https://diaryofindia.com/). The data has its own page on the site, with the same two files: [open data](https://diaryofindia.com/data/). The festivals that have a page there show the same dates.
 
 ## Files
 

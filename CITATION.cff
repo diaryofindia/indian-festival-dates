@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Diary of India"
     website: "https://diaryofindia.com/"
-url: "https://diaryofindia.com/festivals/"
+url: "https://diaryofindia.com/data/"
 repository-code: "https://github.com/diaryofindia/indian-festival-dates"
 license: CC-BY-4.0
 version: "2027.2"
