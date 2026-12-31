@@ -93,6 +93,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -107,6 +108,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -121,6 +123,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -135,6 +138,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -149,6 +153,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -163,6 +168,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -177,6 +183,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -191,6 +198,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -205,6 +213,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -219,6 +228,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -233,6 +243,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -247,6 +258,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Punjab government holiday list, and the eve of Maghi in the Nanakshahi calendar. Drik Panchang has 14 January."
 		},
 		{
@@ -261,6 +273,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -275,6 +288,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": "The Government of India, Gujarat and Uttar Pradesh holiday lists have 14 January."
 		},
 		{
@@ -289,6 +303,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -303,6 +318,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -317,6 +333,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -331,6 +348,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -345,6 +363,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -359,6 +378,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -373,6 +393,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -387,6 +408,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -401,6 +423,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -415,6 +438,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -429,6 +453,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -443,6 +468,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -457,6 +483,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -471,6 +498,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -485,6 +513,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -499,6 +528,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -513,6 +543,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -527,6 +558,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -541,6 +573,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -555,6 +588,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -569,6 +603,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -583,6 +618,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -597,6 +633,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -611,6 +648,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -625,6 +663,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -639,6 +678,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -653,6 +693,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -667,6 +708,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -681,6 +723,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -695,6 +738,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -709,6 +753,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -723,6 +768,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -737,6 +783,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -751,6 +798,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -765,6 +813,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -779,6 +828,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -793,6 +843,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -807,6 +858,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -821,6 +873,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -835,6 +888,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -849,6 +903,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -863,6 +918,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -877,6 +933,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -891,6 +948,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -905,6 +963,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -919,6 +978,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -933,6 +993,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -947,6 +1008,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -961,6 +1023,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -975,6 +1038,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -989,6 +1053,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1003,6 +1068,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1017,6 +1083,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1031,6 +1098,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1045,6 +1113,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1059,6 +1128,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1073,6 +1143,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1087,6 +1158,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1101,6 +1173,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1115,6 +1188,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Islamic Calendar for Singapore",
 			"note": ""
 		},
 		{
@@ -1129,6 +1203,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1143,6 +1218,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-02-09",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1157,6 +1233,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-02-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1171,6 +1248,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1185,6 +1263,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1199,6 +1278,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1213,6 +1293,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1227,6 +1308,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1241,6 +1323,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1255,6 +1338,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1269,6 +1353,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1283,6 +1368,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1297,6 +1383,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1311,6 +1398,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1325,6 +1413,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1339,6 +1428,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1353,6 +1443,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1367,6 +1458,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Government of India",
 			"note": ""
 		},
 		{
@@ -1381,6 +1473,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1395,6 +1488,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1409,6 +1503,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1423,6 +1518,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1437,6 +1533,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1451,6 +1548,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1465,6 +1563,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1479,6 +1578,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Ministry of Manpower, Singapore",
 			"note": ""
 		},
 		{
@@ -1493,6 +1593,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1507,6 +1608,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-03-10",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1521,6 +1623,7 @@
 			"weekday": "Wed",
 			"date_to": "2027-03-11",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1535,6 +1638,7 @@
 			"weekday": "Wed",
 			"date_to": "2027-03-11",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1549,6 +1653,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1563,6 +1668,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1577,6 +1683,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1591,6 +1698,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1605,6 +1713,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1619,6 +1728,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1633,6 +1743,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1647,6 +1758,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1661,6 +1773,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1675,6 +1788,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1689,6 +1803,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1703,6 +1818,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1717,6 +1833,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1731,6 +1848,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "Government of India holiday list. Drik Panchang has 21 March."
 		},
 		{
@@ -1745,6 +1863,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1759,6 +1878,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1773,6 +1893,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1787,6 +1908,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1801,6 +1923,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1815,6 +1938,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1829,6 +1953,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1843,6 +1968,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1857,6 +1983,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1871,6 +1998,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1885,6 +2013,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1899,6 +2028,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1913,6 +2043,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "Government of India holiday list. Maharashtra’s list and Drik Panchang have 22 March."
 		},
 		{
@@ -1927,6 +2058,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1941,6 +2073,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1955,6 +2088,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1969,6 +2103,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1983,6 +2118,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -1997,6 +2133,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2011,6 +2148,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2025,6 +2163,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2039,6 +2178,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2053,6 +2193,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2067,6 +2208,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2081,6 +2223,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2095,6 +2238,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2109,6 +2253,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2123,6 +2268,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2137,6 +2283,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2151,6 +2298,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2165,6 +2313,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2179,6 +2328,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2193,6 +2343,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2207,6 +2358,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2221,6 +2373,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2235,6 +2388,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2249,6 +2403,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2263,6 +2418,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2277,6 +2433,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2291,6 +2448,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2305,6 +2463,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2319,6 +2478,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2333,6 +2493,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2347,6 +2508,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2361,6 +2523,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2375,6 +2538,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2389,6 +2553,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2403,6 +2568,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2417,6 +2583,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2431,6 +2598,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2445,6 +2613,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "church",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2459,6 +2628,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2473,6 +2643,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2487,6 +2658,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2501,6 +2673,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2515,6 +2688,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2529,6 +2703,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2543,6 +2718,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2557,6 +2733,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2571,6 +2748,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2585,6 +2763,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2599,6 +2778,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2613,6 +2793,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2627,6 +2808,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2641,6 +2823,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2655,6 +2838,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2669,6 +2853,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2683,6 +2868,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2697,6 +2883,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2711,6 +2898,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2725,6 +2913,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2739,6 +2928,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2753,6 +2943,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2767,6 +2958,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2781,6 +2973,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2795,6 +2988,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2809,6 +3003,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2823,6 +3018,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2837,6 +3033,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2851,6 +3048,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2865,6 +3063,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2879,6 +3078,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2893,6 +3093,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2907,6 +3108,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2921,6 +3123,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2935,6 +3138,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2949,6 +3153,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2963,6 +3168,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2977,6 +3183,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -2991,6 +3198,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3005,6 +3213,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": "The Government of India's list groups Vishu with Vaisakhi on 14 April. Kerala's own holiday order has 15 April."
 		},
 		{
@@ -3019,6 +3228,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3033,6 +3243,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3047,6 +3258,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3061,6 +3273,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3075,6 +3288,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3089,6 +3303,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3103,6 +3318,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3117,6 +3333,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3131,6 +3348,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3145,6 +3363,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3159,6 +3378,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3173,6 +3393,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3187,6 +3408,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3201,6 +3423,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3215,6 +3438,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3229,6 +3453,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3243,6 +3468,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3257,6 +3483,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3271,6 +3498,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3285,6 +3513,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3299,6 +3528,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3313,6 +3543,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3327,6 +3558,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3341,6 +3573,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3355,6 +3588,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3369,6 +3603,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3383,6 +3618,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3397,6 +3633,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3411,6 +3648,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3425,6 +3663,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3439,6 +3678,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3453,6 +3693,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3467,6 +3708,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3481,6 +3723,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3495,6 +3738,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3509,6 +3753,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3523,6 +3768,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3537,6 +3783,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3551,6 +3798,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3565,6 +3813,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3579,6 +3828,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3593,6 +3843,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3607,6 +3858,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3621,6 +3873,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3635,6 +3888,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3649,6 +3903,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3663,6 +3918,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3677,6 +3933,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3691,6 +3948,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3705,6 +3963,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3719,6 +3978,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3733,6 +3993,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3747,6 +4008,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3761,6 +4023,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3775,6 +4038,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3789,6 +4053,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3803,6 +4068,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3817,6 +4083,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3831,6 +4098,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3845,6 +4113,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3859,6 +4128,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3873,6 +4143,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3887,6 +4158,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3901,6 +4173,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3915,6 +4188,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3929,6 +4203,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3943,6 +4218,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3957,6 +4233,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3971,6 +4248,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3985,6 +4263,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -3999,6 +4278,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4013,6 +4293,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4027,6 +4308,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4041,6 +4323,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4055,6 +4338,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4069,6 +4353,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4083,6 +4368,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4097,6 +4383,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Government of India",
 			"note": ""
 		},
 		{
@@ -4111,6 +4398,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4125,6 +4413,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4139,6 +4428,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4153,6 +4443,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4167,6 +4458,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4181,6 +4473,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4195,6 +4488,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4209,6 +4503,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Ministry of Manpower, Singapore",
 			"note": ""
 		},
 		{
@@ -4223,6 +4518,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4237,6 +4533,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-05-17",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4251,6 +4548,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-05-18",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4265,6 +4563,7 @@
 			"weekday": "Mon",
 			"date_to": "2027-05-18",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4279,6 +4578,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4293,6 +4593,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4307,6 +4608,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4321,6 +4623,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4335,6 +4638,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4349,6 +4653,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4363,6 +4668,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4377,6 +4683,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4391,6 +4698,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4405,6 +4713,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4419,6 +4728,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4433,6 +4743,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4447,6 +4758,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4461,6 +4773,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Government of India",
 			"note": ""
 		},
 		{
@@ -4475,6 +4788,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4489,6 +4803,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4503,6 +4818,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4517,6 +4833,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4531,6 +4848,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4545,6 +4863,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4559,6 +4878,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4573,6 +4893,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Islamic Calendar for Singapore",
 			"note": ""
 		},
 		{
@@ -4587,6 +4908,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4601,6 +4923,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4615,6 +4938,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4629,6 +4953,7 @@
 			"weekday": "Tue",
 			"date_to": "2027-06-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4643,6 +4968,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4657,6 +4983,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4671,6 +4998,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4685,6 +5013,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4699,6 +5028,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4713,6 +5043,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4727,6 +5058,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4741,6 +5073,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4755,6 +5088,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4769,6 +5103,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4783,6 +5118,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4797,6 +5133,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4811,6 +5148,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4825,6 +5163,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4839,6 +5178,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4853,6 +5193,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4867,6 +5208,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4881,6 +5223,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4895,6 +5238,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4909,6 +5253,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4923,6 +5268,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4937,6 +5283,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4951,6 +5298,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4965,6 +5313,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4979,6 +5328,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -4993,6 +5343,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5007,6 +5358,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5021,6 +5373,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5035,6 +5388,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5049,6 +5403,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5063,6 +5418,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5077,6 +5433,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5091,6 +5448,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5105,6 +5463,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5119,6 +5478,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5133,6 +5493,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5147,6 +5508,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5161,6 +5523,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5175,6 +5538,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5189,6 +5553,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5203,6 +5568,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5217,6 +5583,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5231,6 +5598,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5245,6 +5613,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5259,6 +5628,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5273,6 +5643,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5287,6 +5658,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5301,6 +5673,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5315,6 +5688,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5329,6 +5703,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5343,6 +5718,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5357,6 +5733,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5371,6 +5748,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5385,6 +5763,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5399,6 +5778,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5413,6 +5793,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5427,6 +5808,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5441,6 +5823,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5455,6 +5838,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5469,6 +5853,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5483,6 +5868,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5497,6 +5883,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5511,6 +5898,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5525,6 +5913,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5539,6 +5928,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5553,6 +5943,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Government of India",
 			"note": ""
 		},
 		{
@@ -5567,6 +5958,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5581,6 +5973,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5595,6 +5988,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5609,6 +6003,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5623,6 +6018,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5637,6 +6033,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5651,6 +6048,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5665,6 +6063,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "Islamic Calendar for Singapore",
 			"note": ""
 		},
 		{
@@ -5679,6 +6078,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5693,6 +6093,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5707,6 +6108,7 @@
 			"weekday": "Sun",
 			"date_to": "2027-08-16",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5721,6 +6123,7 @@
 			"weekday": "Sat",
 			"date_to": "2027-08-15",
 			"status": "expected",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5735,6 +6138,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5749,6 +6153,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5763,6 +6168,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5777,6 +6183,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5791,6 +6198,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5805,6 +6213,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5819,6 +6228,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5833,6 +6243,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5847,6 +6258,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5861,6 +6273,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5875,6 +6288,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5889,6 +6303,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5903,6 +6318,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -5917,6 +6333,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -5931,6 +6348,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -5945,6 +6363,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -5959,6 +6378,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -5973,6 +6393,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -5987,6 +6408,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6001,6 +6423,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6015,6 +6438,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6029,6 +6453,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6043,6 +6468,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6057,6 +6483,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6071,6 +6498,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6085,6 +6513,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "On the Government of India holiday list, and in a published Parsi calendar."
 		},
 		{
@@ -6099,6 +6528,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6113,6 +6543,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6127,6 +6558,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6141,6 +6573,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6155,6 +6588,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6169,6 +6603,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6183,6 +6618,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6197,6 +6633,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6211,6 +6648,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6225,6 +6663,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6239,6 +6678,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6253,6 +6693,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6267,6 +6708,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6281,6 +6723,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6295,6 +6738,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6309,6 +6753,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6323,6 +6768,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6337,6 +6783,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6351,6 +6798,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6365,6 +6813,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6379,6 +6828,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6393,6 +6843,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6407,6 +6858,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6421,6 +6873,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6435,6 +6888,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6449,6 +6903,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6463,6 +6918,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6477,6 +6933,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6491,6 +6948,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6505,6 +6963,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6519,6 +6978,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6533,6 +6993,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6547,6 +7008,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6561,6 +7023,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6575,6 +7038,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6589,6 +7053,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6603,6 +7068,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6617,6 +7083,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6631,6 +7098,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6645,6 +7113,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6659,6 +7128,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6673,6 +7143,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6687,6 +7158,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6701,6 +7173,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6715,6 +7188,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6729,6 +7203,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6743,6 +7218,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6757,6 +7233,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6771,6 +7248,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6785,6 +7263,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6799,6 +7278,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6813,6 +7293,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6827,6 +7308,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6841,6 +7323,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6855,6 +7338,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6869,6 +7353,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6883,6 +7368,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6897,6 +7383,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6911,6 +7398,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6925,6 +7413,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6939,6 +7428,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6953,6 +7443,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6967,6 +7458,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6981,6 +7473,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -6995,6 +7488,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7009,6 +7503,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7023,6 +7518,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7037,6 +7533,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7051,6 +7548,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7065,6 +7563,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7079,6 +7578,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7093,6 +7593,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7107,6 +7608,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7121,6 +7623,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7135,6 +7638,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7149,6 +7653,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7163,6 +7668,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7177,6 +7683,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7191,6 +7698,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7205,6 +7713,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7219,6 +7728,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7233,6 +7743,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7247,6 +7758,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7261,6 +7773,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7275,6 +7788,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7289,6 +7803,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7303,6 +7818,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7317,6 +7833,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7331,6 +7848,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7345,6 +7863,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7359,6 +7878,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7373,6 +7893,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7387,6 +7908,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7401,6 +7923,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7415,6 +7938,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7429,6 +7953,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7443,6 +7968,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7457,6 +7983,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7471,6 +7998,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7485,6 +8013,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7499,6 +8028,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7513,6 +8043,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7527,6 +8058,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7541,6 +8073,7 @@
 			"weekday": "Mon",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7555,6 +8088,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7569,6 +8103,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7583,6 +8118,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7597,6 +8133,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7611,6 +8148,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7625,6 +8163,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7639,6 +8178,7 @@
 			"weekday": "Tue",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7653,6 +8193,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7667,6 +8208,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7681,6 +8223,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7695,6 +8238,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7709,6 +8253,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7723,6 +8268,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7737,6 +8283,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7751,6 +8298,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7765,6 +8313,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7779,6 +8328,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7793,6 +8343,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7807,6 +8358,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7821,6 +8373,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7835,6 +8388,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7849,6 +8403,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": "Singapore's public holiday for Deepavali is Thursday 28 October, the Tamil day. Lakshmi Puja is the evening after."
 		},
 		{
@@ -7863,6 +8418,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": "Malaysia's public holiday for Deepavali is Thursday 28 October, the Tamil day. Lakshmi Puja is the evening after."
 		},
 		{
@@ -7877,6 +8433,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7891,6 +8448,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7905,6 +8463,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7919,6 +8478,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7933,6 +8493,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7947,6 +8508,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7961,6 +8523,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7975,6 +8538,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -7989,6 +8553,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8003,6 +8568,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8017,6 +8583,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8031,6 +8598,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8045,6 +8613,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8059,6 +8628,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8073,6 +8643,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8087,6 +8658,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8101,6 +8673,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8115,6 +8688,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8129,6 +8703,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8143,6 +8718,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8157,6 +8733,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8171,6 +8748,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8185,6 +8763,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8199,6 +8778,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8213,6 +8793,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8227,6 +8808,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8241,6 +8823,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8255,6 +8838,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8269,6 +8853,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8283,6 +8868,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8297,6 +8883,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8311,6 +8898,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8325,6 +8913,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8339,6 +8928,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8353,6 +8943,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8367,6 +8958,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8381,6 +8973,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8395,6 +8988,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8409,6 +9003,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8423,6 +9018,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8437,6 +9033,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8451,6 +9048,7 @@
 			"weekday": "Thu",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8465,6 +9063,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8479,6 +9078,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8493,6 +9093,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8507,6 +9108,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8521,6 +9123,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8535,6 +9138,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8549,6 +9153,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8563,6 +9168,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8577,6 +9183,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8591,6 +9198,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8605,6 +9213,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8619,6 +9228,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8633,6 +9243,7 @@
 			"weekday": "Sun",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8647,6 +9258,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8661,6 +9273,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8675,6 +9288,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8689,6 +9303,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8703,6 +9318,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8717,6 +9333,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8731,6 +9348,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8745,6 +9363,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8759,6 +9378,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8773,6 +9393,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8787,6 +9408,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8801,6 +9423,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8815,6 +9438,7 @@
 			"weekday": "Wed",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8829,6 +9453,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8843,6 +9468,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8857,6 +9483,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8871,6 +9498,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8885,6 +9513,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8899,6 +9528,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8913,6 +9543,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8927,6 +9558,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8941,6 +9573,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8955,6 +9588,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8969,6 +9603,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8983,6 +9618,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -8997,6 +9633,7 @@
 			"weekday": "Sat",
 			"date_to": "",
 			"status": "fixed",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9011,6 +9648,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9025,6 +9663,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9039,6 +9678,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "The SGPC calendar, as listed on Sikh websites, has one day for everyone. Drik Panchang has 14 January for this place."
 		},
 		{
@@ -9053,6 +9693,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "The SGPC calendar, as listed on Sikh websites, has one day for everyone. Drik Panchang has 14 January for this place."
 		},
 		{
@@ -9067,6 +9708,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "The SGPC calendar, as listed on Sikh websites, has one day for everyone. Drik Panchang has 14 January for this place."
 		},
 		{
@@ -9081,6 +9723,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "The SGPC calendar, as listed on Sikh websites, has one day for everyone. Drik Panchang has 14 January for this place."
 		},
 		{
@@ -9095,6 +9738,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "listed",
+			"announced_by": "",
 			"note": "The SGPC calendar, as listed on Sikh websites, has one day for everyone. Drik Panchang has 14 January for this place."
 		},
 		{
@@ -9109,6 +9753,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9123,6 +9768,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9137,6 +9783,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9151,6 +9798,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9165,6 +9813,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		},
 		{
@@ -9179,6 +9828,7 @@
 			"weekday": "Fri",
 			"date_to": "",
 			"status": "checked",
+			"announced_by": "",
 			"note": ""
 		}
 	]
