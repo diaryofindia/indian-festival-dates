@@ -1,0 +1,21 @@
+# Sends the two data files and the card to https://huggingface.co/datasets/diaryofindia/indian-festival-dates at each release.
+# No password is stored: Hugging Face trusts this workflow of this repository ("Trusted Publishers" in the data set's settings).
+# Set only the repository and the workflow there. A branch rule would refuse releases, which run from a tag.
+name: Hugging Face
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - run: pip install "huggingface_hub==2.9.0"
+      - run: mkdir out && cp data/*.csv data/*.json LICENSE out/ && cp .github/hugging-face-card.md out/README.md
+      - run: hf upload diaryofindia/indian-festival-dates out . --repo-type dataset --commit-message "From GitHub, ${GITHUB_REF_NAME} (${GITHUB_SHA::7})"
+        env:
+          HF_OIDC_RESOURCE: datasets/diaryofindia/indian-festival-dates
